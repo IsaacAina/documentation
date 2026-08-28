@@ -2,7 +2,7 @@
 
 [![Publish](https://github.com/npm/documentation/actions/workflows/publish.yml/badge.svg)](https://github.com/npm/documentation/actions/workflows/publish.yml)
 
-This is the documentation for [https://docs.npmjs.com/](https://docs.npmjs.com/).
+This repository contains the source content and GitHub Actions workflows used to build the npm documentation site at https://docs.npmjs.com/ 
 
 [This repository](https://github.com/npm/documentation) contains the content for our documentation site, and the GitHub Actions workflows that generate the site itself.
 
